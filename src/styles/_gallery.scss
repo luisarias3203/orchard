@@ -64,16 +64,16 @@
   }
 
   &__heading {
-    @include white-rule-before(18px, 25px);
+    @include white-rule-before;
   }
 
   &__paragraph {
-    margin-bottom: 25px;
+    margin-bottom: 30px;
     line-height: 1.43;
   }
 
   &__callout-title {
-    margin-bottom: 8px;
+    margin-bottom: 10px;
   }
 
   &__dialog {

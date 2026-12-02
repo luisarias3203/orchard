@@ -7,10 +7,10 @@
   line-height: map.get($line-heights, $variant);
 }
 
-@mixin white-rule-before($padding-bottom, $margin-bottom) {
+@mixin white-rule-before {
   position: relative;
-  margin-bottom: $margin-bottom;
-  padding-bottom: $padding-bottom;
+  margin-bottom: 30px;
+  padding-bottom: 30px;
 
   &::before {
     position: absolute;
