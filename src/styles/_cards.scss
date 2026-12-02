@@ -7,13 +7,16 @@
   &__heading {
     @include white-rule-before(18px, 30px);
 
+    width: fit-content;
+    margin-right: auto;
+    margin-left: auto;
     text-align: center;
   }
 
   &__list {
     display: grid;
     grid-template-columns: 1fr;
-    column-gap: $space-content-gap;
+    column-gap: $space-grid-gap;
     padding-left: 0;
     list-style: none;
 
@@ -44,7 +47,7 @@
   display: block;
   width: 100%;
   aspect-ratio: 1.25;
-  margin-bottom: 20px;
+  margin-bottom: $space-content-gap;
   object-fit: cover;
 }
 
@@ -66,5 +69,5 @@
 }
 
 .card__title {
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
