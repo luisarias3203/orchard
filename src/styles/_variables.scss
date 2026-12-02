@@ -1,0 +1,34 @@
+$color-white: #fff;
+$color-black: #000;
+$color-text: $color-white;
+$color-text-muted: #c5c8c8;
+$color-accent: #cf1430;
+$color-background: #0e1414;
+$font-family-body: "Open Sans", arial, sans-serif;
+$font-weight-light: 300;
+$font-weight-bold: 700;
+$container-max-width: 1146px;
+$space-section-y: 120px;
+$space-content-gap: 30px;
+$space-grid-gap: 10px;
+$font-sizes: (
+  section-title: 30px,
+  card-title: 21px,
+  body: 21px,
+  eyebrow: 15px,
+  callout: 21px,
+);
+$line-heights: (
+  section-title: 1.1,
+  card-title: 1.43,
+  body: 1.43,
+  eyebrow: 1.4,
+  callout: 1.43,
+);
+$font-weights: (
+  section-title: $font-weight-light,
+  card-title: $font-weight-bold,
+  body: $font-weight-light,
+  eyebrow: $font-weight-bold,
+  callout: $font-weight-bold,
+);

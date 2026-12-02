@@ -1,0 +1,69 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+:root {
+  font-family: $font-family-body;
+  font-synthesis: none;
+  text-rendering: optimizelegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  max-width: $container-max-width;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 48px 24px;
+}
+
+@media (width >= 768px) {
+  .container {
+    padding: 64px 24px;
+  }
+}
+
+@media (width >= 1280px) {
+  .container {
+    padding: $space-section-y 0;
+  }
+}
+
+.typography {
+  &--section-title {
+    @include typography(section-title);
+
+    letter-spacing: 1.5px;
+  }
+
+  &--card-title {
+    @include typography(card-title);
+  }
+
+  &--body {
+    @include typography(body);
+  }
+
+  &--eyebrow {
+    @include typography(eyebrow);
+  }
+
+  &--callout {
+    @include typography(callout);
+  }
+
+  &--color-default {
+    color: $color-text;
+  }
+
+  &--color-muted {
+    color: $color-text-muted;
+  }
+
+  &--color-accent {
+    color: $color-accent;
+  }
+
+  &--uppercase {
+    text-transform: uppercase;
+  }
+}
